@@ -603,4 +603,233 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-vis
   background: repeating-conic-gradient(#fff3df 0 4deg, #ff9b3d 4deg 42deg);
   box-shadow: 0 5px 8px #7773;
 }
+
+/* Product-specific forms used by the existing shop illustration markup. */
+.product-art {
+  background: radial-gradient(ellipse at 50% 82%, #d8d8d5 0, #e9ebeb 20%, #eef1f2 62%);
+}
+.art-object.vases {
+  background: radial-gradient(ellipse at 32% 22%, #fff4df 0 7%, #f0c49f 16%, var(--art-tone) 68%, #c28c69 100%);
+}
+.art-object.vases::before {
+  height: 14px;
+}
+.art-object.vases i {
+  background: linear-gradient(90deg, #586e43, #8d9b68 55%, #586e43);
+}
+.product-art[style*="#e9edef"] .art-object.vases,
+.quickview-art .product-art[style*="#e9edef"] .art-object.vases {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 31% 23%, #fff 0 12%, #f8f7f4 40%, #d8d8d5 100%);
+}
+.product-art[style*="#efc0a7"] .art-object.vases {
+  width: 56px;
+  height: 98px;
+  border-radius: 15px 15px 13px 13px;
+  background: linear-gradient(90deg, #e8ae91, #f8cdb6 45%, #e3a687);
+}
+.product-art[style*="#efc0a7"] .art-object.vases::before {
+  left: 16px;
+  width: 24px;
+  background: linear-gradient(90deg, #d99b79, #f2c0a0, #d69775);
+}
+.product-art[style*="#efc0a7"] .art-object.vases i {
+  width: 5px;
+  height: 72px;
+  top: -78px;
+  background: repeating-linear-gradient(0deg, #b58c5d 0 3px, #f3dfbe 3px 6px);
+}
+.product-art[style*="#efc0a7"] .art-object.vases i:nth-child(2) {
+  left: 25px;
+  transform: rotate(8deg);
+}
+.product-art[style*="#efc0a7"] .art-object.vases i:nth-child(3) {
+  left: 39px;
+  transform: rotate(-10deg);
+}
+.product-art[style*="#f0eee8"] .art-object.tableware {
+  width: 120px;
+  height: 58px;
+}
+.product-art--citrus-fruit-bowl .art-object.tableware i {
+  display: block;
+  z-index: 1;
+  position: absolute;
+  top: -38px;
+  left: 20px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #fff1c7 0 7%, #ffb957 18%, #e87517 100%);
+  box-shadow: inset -4px -4px 7px #aa4a1930;
+  transform: none;
+}
+.product-art--citrus-fruit-bowl .art-object.tableware i::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 13px;
+  width: 11px;
+  height: 7px;
+  border-radius: 100% 0 100% 0;
+  background: #71864d;
+}
+.product-art--citrus-fruit-bowl .art-object.tableware i:nth-child(2) { left: 51px; top: -49px; }
+.product-art--citrus-fruit-bowl .art-object.tableware i:nth-child(3) { left: 83px; top: -39px; }
+.product-art--morning-cup .art-object.tableware {
+  width: 48px;
+  height: 54px;
+  border-radius: 5px 5px 12px 12px;
+  background: linear-gradient(90deg, #e9e6e1, #fff 50%, #e5e1db);
+}
+.product-art--morning-cup .art-object.tableware::after {
+  left: 35px;
+  top: 12px;
+  width: 22px;
+  height: 24px;
+  border: 6px solid #e9e6e1;
+  border-left: 0;
+  border-radius: 0 15px 15px 0;
+  background: transparent;
+}
+.product-art--trinket-dish .art-object.tableware {
+  width: 112px;
+  height: 34px;
+  border-radius: 4px 4px 55% 55%;
+}
+.product-art--trinket-dish .art-object.tableware i {
+  display: block;
+  position: absolute;
+  left: 43px;
+  top: -48px;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #fff1c7 0 7%, #ffb957 18%, #e87517 100%);
+  transform: none;
+}
+.product-art--trinket-dish .art-object.tableware i:nth-child(2) {
+  left: 145px;
+  top: -31px;
+  width: 43px;
+  height: 43px;
+  border: 5px solid #ff8b27;
+  background: repeating-conic-gradient(#fff2d9 0 5deg, #ff9a3c 5deg 42deg);
+  transform: none;
+}
+.product-art--trinket-dish .art-object.tableware i:nth-child(3) { display: none; }
+.art-object.candles i { display: none; }
+.product-art--golden-hour-candle .art-object.candles {
+  width: 44px;
+  height: 82px;
+  box-shadow: 48px 15px 0 -6px #efbf9f, 0 14px 18px #7773, inset -6px -4px 8px #b6785744;
+}
+.product-art--golden-hour-candle .art-object.candles i:first-child {
+  display: block;
+  left: 68px;
+  top: -2px;
+  width: 8px;
+  height: 12px;
+  border-radius: 70% 30% 65% 35%;
+  background: radial-gradient(ellipse at 50% 70%, #ffad2e 0 30%, #ffd36c 70%, transparent 73%);
+  transform: rotate(12deg);
+}
+.product-art--orange-peel-tin .art-object.candles {
+  width: 74px;
+  height: 46px;
+  border-radius: 13px 13px 10px 10px;
+  background: linear-gradient(90deg, #dedbd5, #fff 48%, #d9d5cf);
+}
+.product-art--orange-peel-tin .art-object.candles::before { display: none; }
+.product-art--orange-peel-tin .art-object.candles::after {
+  top: -18px;
+  left: 48%;
+}
+.art-object.botanicals::before {
+  display: block;
+  position: absolute;
+  left: -21px;
+  top: -2px;
+  width: 58px;
+  height: 62px;
+  border-radius: 7px 7px 12px 12px;
+  background: linear-gradient(90deg, #e5b294, #f6d0b9 48%, #dfa987);
+  box-shadow: 0 11px 15px #7773;
+}
+.art-object.botanicals i { z-index: 1; }
+.product-art--dried-pampas-bundle .art-object.botanicals i::after {
+  width: 18px;
+  height: 38px;
+  left: -8px;
+  top: -7px;
+  border-radius: 70% 30% 70% 30%;
+  background: repeating-linear-gradient(135deg, #ddc6a5 0 3px, #f5e8d2 3px 6px);
+  box-shadow: 8px 6px 0 -1px #ead7ba, -5px 12px 0 -2px #d4bb98;
+}
+.product-art--dried-citrus-garland .art-object.botanicals::before { display: none; }
+.product-art--dried-citrus-garland .art-object.botanicals i {
+  top: -50px;
+  left: 23px;
+  width: 62px;
+  height: 62px;
+  border: 5px solid #ff8b27;
+  border-radius: 50%;
+  background: repeating-conic-gradient(#fff2d9 0 5deg, #ff9a3c 5deg 42deg);
+  box-shadow: 62px 10px 0 -2px #ff9a3c, 33px 58px 0 -7px #ff9a3c;
+}
+.product-art--dried-citrus-garland .art-object.botanicals i:nth-child(2),
+.product-art--dried-citrus-garland .art-object.botanicals i:nth-child(3) { display: none; }
+.art-object.sets {
+  width: 180px;
+  height: 66px;
+}
+.art-object.sets i {
+  top: auto;
+  bottom: 0;
+  left: 0;
+  width: 26px;
+  height: 43px;
+  border-radius: 4px 4px 7px 7px;
+  background: linear-gradient(90deg, #e4e0da, #fff 50%, #d9d5ce);
+  transform: none;
+}
+.art-object.sets i:nth-child(2) {
+  left: 52px;
+  bottom: 4px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #fff1c7 0 7%, #ffb957 18%, #e87517 100%);
+}
+.art-object.sets i:nth-child(3) {
+  left: 130px;
+  bottom: 0;
+  width: 36px;
+  height: 25px;
+  border-radius: 3px 3px 50% 50%;
+  background: linear-gradient(#fff, #e8e5e0);
+}
+.art-object.sets::before {
+  display: block;
+  left: 94px;
+  top: auto;
+  bottom: 0;
+  width: 25px;
+  height: 43px;
+  border-radius: 4px 4px 7px 7px;
+  background: linear-gradient(90deg, #e9b294, #f7d1b8 48%, #e8af8d);
+  box-shadow: 0 9px 12px #7773;
+}
+.art-object.sets::after {
+  content: "";
+  position: absolute;
+  left: 103px;
+  top: 5px;
+  width: 7px;
+  height: 10px;
+  border-radius: 70% 30% 65% 35%;
+  background: radial-gradient(ellipse at 50% 70%, #ffad2e 0 30%, #ffd36c 70%, transparent 73%);
+}
 .shop-product mark{background:#ffe2ca;color:inherit;padding:0 1px}
