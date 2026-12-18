@@ -358,4 +358,249 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-vis
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 .peach-pot{background:var(--pot-tone,#efbda5)}
+
+/* Refined CSS still-life artwork based on the supplied Citra & Co. references. */
+.botanical-vase {
+  background: radial-gradient(ellipse at 31% 22%, #fff 0 17%, #f7f6f4 45%, #e5e3df 100%);
+  box-shadow: 0 18px 24px #786f6530, inset -12px -8px 18px #c9c7c333;
+}
+.botanical-vase::before {
+  content: "";
+  position: absolute;
+  left: 42%;
+  top: -5px;
+  width: 16%;
+  height: 9px;
+  border-radius: 50%;
+  background: linear-gradient(#e8e6e2, #faf9f7 55%, #d8d5d0);
+}
+.stems { background: linear-gradient(90deg, #536841, #81925f 60%, #536841); }
+.stems::before,
+.stems::after {
+  width: 15px;
+  height: 29px;
+  border-radius: 100% 0 100% 0;
+  background: linear-gradient(135deg, #91a76d, #718956 68%, #526a43);
+  box-shadow: 20px 25px #718956, -16px 48px #738b56, 18px 67px #637c4b;
+}
+.peach-pot {
+  background: linear-gradient(90deg, #f0bda4, #f9d0b8 42%, #efb79b);
+  box-shadow: 0 15px 19px #a98a7440, inset 7px 0 12px #fff4;
+}
+.peach-pot::before {
+  content: "";
+  position: absolute;
+  left: -2px;
+  top: -5px;
+  width: calc(100% + 4px);
+  height: 12px;
+  border-radius: 50%;
+  background: linear-gradient(#f5c4a8, #e9a988);
+}
+.peach-pot i {
+  background: repeating-linear-gradient(0deg, #c5a16e 0 3px, #f5e2c4 3px 6px);
+  box-shadow: 0 2px 3px #80634440;
+}
+.orange,
+.fresh-orange,
+.loose-orange,
+.hero-citrus,
+.banner-orange::after {
+  background:
+    radial-gradient(ellipse at 31% 25%, #fff4cb 0 5%, #ffc56f 10%, transparent 26%),
+    radial-gradient(circle at 63% 68%, #e97818 0 1px, transparent 1.7px),
+    radial-gradient(circle at 30% 25%, #ffbc55, #f88c24 55%, #d85c10 100%);
+}
+.orange-two::before,
+.orange-three::before,
+.fresh-orange::before,
+.loose-orange::before,
+.hero-citrus::before,
+.banner-orange::after {
+  content: "";
+}
+.orange-two::before,
+.orange-three::before,
+.fresh-orange::before,
+.loose-orange::before,
+.hero-citrus::before,
+.banner-orange::after {
+  background-image:
+    radial-gradient(ellipse at 50% 0%, #6f8851 0 40%, transparent 43%),
+    radial-gradient(circle at 30% 25%, #ffbf61, #ed791c 72%);
+  background-size: 13px 9px, 100% 100%;
+  background-position: 50% 1px, center;
+  background-repeat: no-repeat;
+}
+.orange-one::before,
+.orange-two::before,
+.orange-three::before,
+.loose-orange::before,
+.hero-citrus::before {
+  position: absolute;
+  left: 42%;
+  top: -4px;
+  width: 14px;
+  height: 9px;
+  border-radius: 100% 0 100% 0;
+  transform: rotate(28deg);
+  background: linear-gradient(135deg, #91a05e, #607848);
+  z-index: 1;
+}
+.fresh-orange::before,
+.loose-orange::before,
+.hero-citrus::before,
+.banner-orange::after {
+  background-size: 20px 12px, 100% 100%;
+  background-position: 50% 1px, center;
+}
+.orange-slice {
+  background: repeating-conic-gradient(from 8deg at 50% 100%, #fff4d9 0 4deg, #ffad4b 4deg 39deg);
+  box-shadow: 0 6px 10px #9b632e30;
+}
+.citrus-slices i {
+  background:
+    radial-gradient(circle, #fff5df 0 8%, transparent 9%),
+    repeating-conic-gradient(from 4deg, #fff7e8 0 3deg, #ff9b3d 3deg 42deg, #f7a34d 42deg 45deg);
+  box-shadow: 0 7px 13px #9b632e35, inset 0 0 0 3px #ffb45d;
+}
+.citrus-slices i::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid #fff7e8aa;
+  border-radius: 50%;
+}
+.fresh-orange {
+  position: relative;
+  background:
+    radial-gradient(circle at 32% 25%, #fff0c5 0 5%, #ffc56f 10%, transparent 26%),
+    radial-gradient(circle at 68% 72%, #e97818 0 1px, transparent 1.8px),
+    radial-gradient(circle at 30% 25%, #ffb94f, var(--orange-tone, #e87919) 72%, #d45b11);
+  box-shadow: 0 16px 20px #8e4b2438, inset -9px -8px 14px #b64e1833;
+}
+.fresh-orange::before {
+  position: absolute;
+  left: 43%;
+  top: -5px;
+  width: 18px;
+  height: 11px;
+  border-radius: 100% 0 100% 0;
+  transform: rotate(28deg);
+  background: linear-gradient(135deg, #8b9a58, #5f7846);
+}
+.product-still-life .fruit-bowl {
+  border-radius: 0 0 92px 92px;
+  background: linear-gradient(180deg, #fff 0%, #f8f7f5 48%, #e6e4e0 100%);
+  box-shadow: 0 17px 19px #7773, inset 0 -8px 15px #d3d0ca55;
+}
+.product-still-life .fruit-bowl::before {
+  content: "";
+  position: absolute;
+  left: -2%;
+  top: -5px;
+  width: 104%;
+  height: 15px;
+  border-radius: 50%;
+  background: linear-gradient(#fff, #e8e5e1);
+}
+.fruit-bowl i {
+  background:
+    radial-gradient(circle at 31% 24%, #fff0c4 0 5%, #ffc56b 10%, transparent 27%),
+    radial-gradient(circle at 65% 72%, #e77b1d 0 1px, transparent 1.6px),
+    radial-gradient(circle at 30% 25%, #ffb850, #f1811d 72%, #d45b12);
+  box-shadow: inset -4px -4px 7px #aa4a1930;
+}
+.fruit-bowl i::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 12px;
+  width: 10px;
+  height: 6px;
+  border-radius: 100% 0 100% 0;
+  background: #71864d;
+  transform: rotate(22deg);
+}
+.product-still-life .small-vessel {
+  border-radius: 6px 6px 9px 9px;
+  background: linear-gradient(90deg, #f0eeeb, #fff 45%, #e8e5e1);
+  box-shadow: 0 10px 14px #7773, inset -5px 0 8px #dad6d0;
+}
+.amber-vase {
+  background: radial-gradient(ellipse at 30% 24%, #f4c8a4, var(--vase-tone, #efb58f) 62%, #c78c63 100%);
+  box-shadow: 0 13px 18px #9c795c45, inset -9px -6px 13px #9e684344;
+}
+.amber-vase::before {
+  background: linear-gradient(90deg, #a96f3e, #c48b55 50%, #9e673c);
+}
+.amber-vase::after {
+  content: "";
+  position: absolute;
+  left: 38%;
+  top: -8px;
+  width: 24%;
+  height: 7px;
+  border-radius: 50%;
+  background: linear-gradient(#8f603d, #cf9862);
+}
+.art-object {
+  background: radial-gradient(ellipse at 32% 22%, #fff4df 0 7%, #f2c49c 15%, var(--art-tone) 68%, #c28c69 100%);
+  box-shadow: 0 15px 19px #7773, inset -8px -6px 12px #7772;
+}
+.art-object::before {
+  background: linear-gradient(90deg, #b97945, #d49a62 55%, #a76b3e);
+}
+.art-object.tableware {
+  background: linear-gradient(180deg, #fff 0 12%, #f6f5f2 46%, #dedbd6 100%);
+  box-shadow: 0 14px 18px #7773, inset 0 -7px 10px #d3d0ca88;
+}
+.art-object.tableware::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 11px;
+  border-radius: 50%;
+  background: linear-gradient(#fff, #e8e5e0);
+}
+.art-object.candles {
+  background: linear-gradient(90deg, #e9b294, #f7d1b8 45%, #e8af8d);
+  box-shadow: 0 13px 17px #7773, inset -6px -4px 8px #b6785744;
+}
+.art-object.candles::after {
+  content: "";
+  position: absolute;
+  left: 45%;
+  top: -17px;
+  width: 10px;
+  height: 15px;
+  border-radius: 70% 30% 65% 35%;
+  background: radial-gradient(ellipse at 50% 70%, #ffb02e 0 30%, #ffd36c 70%, transparent 73%);
+  transform: rotate(12deg);
+}
+.art-object.botanicals i {
+  background: linear-gradient(90deg, #586e43, #8d9b68 55%, #586e43);
+}
+.art-object.botanicals i::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 26px;
+  left: -12px;
+  top: 12px;
+  border-radius: 100% 0 100% 0;
+  background: linear-gradient(135deg, #9baa72, #697e4b);
+  box-shadow: 20px 23px #748957, -5px 48px #829663;
+}
+.look-still-life i {
+  background: linear-gradient(90deg, #e1ddd6, #f3f0eb 50%, #d7d2ca);
+  box-shadow: 0 6px 9px #7772;
+}
+.look-still-life i:nth-child(2) {
+  background: radial-gradient(circle at 30% 25%, #fff0c5 0 7%, #ffac48 18%, #e87517 100%);
+}
+.look-still-life i:nth-child(3) {
+  background: repeating-conic-gradient(#fff3df 0 4deg, #ff9b3d 4deg 42deg);
+  box-shadow: 0 5px 8px #7773;
+}
 .shop-product mark{background:#ffe2ca;color:inherit;padding:0 1px}
